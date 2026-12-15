@@ -111,13 +111,12 @@
       <figure{% if p.bio %} class="has-bio" tabindex="0" role="button" aria-haspopup="dialog" data-bio="bio-{{ forloop.index }}"{% endif %}>
         {%- if p.photo != "" and p.photo %}<img src="assets/img/{{ p.photo }}" alt="{{ p.name }}">{% else %}<span class="ini" aria-hidden="true">{{ p.name | slice: 0 }}</span>{% endif %}
         <figcaption><b>{{ p.name }}</b>{{ p.role }}{% if p.bio %}<i class="rb">Read bio +</i>{% endif %}</figcaption>
-        {%- if p.link %}<a class="rb" style="text-decoration:none" href="{{ p.link }}">Read bio &rarr;</a>{% endif %}
         {%- if p.bio %}
         <dialog class="bio-d" id="bio-{{ forloop.index }}" aria-label="{{ p.name }}">
           <button class="x" type="button" aria-label="Close">&times;</button>
           <div class="in">
             {%- if p.photo != "" and p.photo %}<img src="assets/img/{{ p.photo }}" alt="">{% endif %}
-            <div><h3>{{ p.name }}</h3><p class="r">{{ p.role }}</p><p>{{ p.bio }}</p>{% if p.github %}<a class="gh" href="{{ p.github }}">GitHub &rarr;</a>{% endif %}</div>
+            <div><h3>{{ p.name }}</h3><p class="r">{{ p.role }}</p><p>{{ p.bio }}</p>{% if p.github %}<a class="gh" href="{{ p.github }}">GitHub &rarr;</a>{% endif %}{% if p.link %}<a class="gh" href="{{ p.link }}">USC profile &rarr;</a>{% endif %}</div>
           </div>
         </dialog>
         {%- endif %}
