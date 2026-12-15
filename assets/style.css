@@ -119,3 +119,5 @@ footer{border-top:1px solid var(--line);padding:36px 0 48px}
 .soft i{display:block;font:500 11px var(--mono);letter-spacing:.14em;color:var(--gold);font-style:normal;margin-bottom:6px}
 .pubs .jr{color:var(--gold);font-style:italic;font-weight:500}
 .honors{list-style:none;padding:0;margin:0}.honors li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--mute)}.honors time{font:13px var(--mono);color:var(--gold)}
+.team .bio{margin:10px 0 6px;font-size:13px;line-height:1.55;color:var(--mute)}
+.team .gh{font:12px var(--mono);text-decoration:none}
