@@ -15,8 +15,8 @@ em{font-style:italic;color:var(--gold)}
 #progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--gold);z-index:20}
 .top{position:sticky;top:0;z-index:10;background:rgba(var(--veil),.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;gap:24px;height:60px;max-width:1000px}
-.brand{font:400 26px var(--serif);color:var(--ink);text-decoration:none;white-space:nowrap}
-.brand small{font:500 10px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin-left:8px}
+.brand{font:400 32px var(--serif);color:var(--ink);text-decoration:none;white-space:nowrap}
+.brand small{font:500 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin-left:8px}
 .top nav{margin-left:auto;display:flex;gap:26px}
 .top nav a{font:400 15px var(--mono);color:var(--ink);text-decoration:none;white-space:nowrap;padding:10px 0}
 .top nav a i{font-style:normal;color:var(--dim);margin-right:6px}
