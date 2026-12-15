@@ -5,7 +5,7 @@ affiliation: Keck School of Medicine of USC · Norris Comprehensive Cancer Cente
 place: Los Angeles, CA
 # Big statements. Text inside * * is shown in the accent colour (italic).
 hero: AI and multi-omics to decode how *aging reshapes* our blood.
-mission: Using AI to turn biological data into *early answers* for leukemia and aging.
+mission: Using AI to turn biological data into *a deeper understanding of* leukemia and aging.
 funders:
   - {org: NIH, name: National Institute of General Medical Sciences}
   - {org: NIH, name: National Cancer Institute}
