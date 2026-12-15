@@ -111,6 +111,8 @@
       <figure>
         {%- if p.photo != "" and p.photo %}<img src="assets/img/{{ p.photo }}" alt="{{ p.name }}">{% else %}<span class="ini" aria-hidden="true">{{ p.name | slice: 0 }}</span>{% endif %}
         <figcaption><b>{{ p.name }}</b>{{ p.role }}</figcaption>
+        {%- if p.bio %}<p class="bio">{{ p.bio }}</p>{% endif %}
+        {%- if p.github %}<a class="gh" href="{{ p.github }}">GitHub &rarr;</a>{% endif %}
       </figure>
       {%- endfor %}
     </div>
