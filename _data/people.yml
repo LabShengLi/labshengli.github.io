@@ -23,7 +23,9 @@ current:
     photo: ""
   - name: Yikai Tu
     role: Master's Student
-    photo: ""
+    photo: "Yikai Tu headshot tight.jpg"
+    bio: "Yikai Tu is a master's student in Translational Biotechnology at USC, with a B.S. in Bioinformatics from Zhejiang University and the University of Edinburgh. In the lab, he develops Methclone 2.0, a workflow for measuring DNA methylation heterogeneity across sequencing platforms. Outside the lab, he loves American football and cheers for the Los Angeles Rams and USC Trojans."
+    github: https://github.com/tuyikai
   - name: Yuxi Li
     role: Master's Student
     photo: ""
