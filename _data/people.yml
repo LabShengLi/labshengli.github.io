@@ -5,7 +5,8 @@ current:
     photo: "sheng-li.jpg"
   - name: Yang Liu, Ph.D.
     role: Research Scientist
-    photo: "yang-liu.jpg"
+    photo: "Yang_Liu_headshot-balanced.jpg"
+    bio: "Yang Liu holds a bachelor's degree and a PhD in computer science from Xi'an Jiaotong University and completed part of his doctoral training at Blekinge Institute of Technology in Sweden. His research focuses on using machine learning, deep learning, and agentic AI to analyze heterogeneous biological data, including long-read sequencing and multi-omics datasets."
   - name: Qiuyang Zhang
     role: PhD Student
     photo: ""
