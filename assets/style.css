@@ -119,5 +119,19 @@ footer{border-top:1px solid var(--line);padding:36px 0 48px}
 .soft i{display:block;font:500 11px var(--mono);letter-spacing:.14em;color:var(--gold);font-style:normal;margin-bottom:6px}
 .pubs .jr{color:var(--gold);font-style:italic;font-weight:500}
 .honors{list-style:none;padding:0;margin:0}.honors li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--mute)}.honors time{font:13px var(--mono);color:var(--gold)}
-.team .bio{margin:10px 0 6px;font-size:13px;line-height:1.55;color:var(--mute)}
-.team .gh{font:12px var(--mono);text-decoration:none}
+.gh{font:12px var(--mono);text-decoration:none}
+.team .has-bio{cursor:pointer}
+.team .has-bio img{transition:outline-color .2s;outline:2px solid transparent;outline-offset:3px}
+.team .has-bio:hover img,.team .has-bio:focus-visible img{outline-color:var(--gold)}
+.team .has-bio:focus-visible{outline:none}
+.team .rb{display:block;margin-top:6px;font:500 11px var(--mono);letter-spacing:.08em;color:var(--gold);font-style:normal}
+.bio-d{max-width:680px;width:calc(100% - 40px);background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:36px;cursor:default}
+.bio-d::backdrop{background:rgba(20,0,2,.72);backdrop-filter:blur(4px)}
+.bio-d .in{display:grid;grid-template-columns:150px minmax(0,1fr);gap:28px;align-items:start}
+.bio-d img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:4px;margin:0}
+.bio-d h3{font-size:32px;margin:0 0 6px}
+.bio-d .r{font:12px var(--mono);color:var(--dim);margin:0 0 16px;letter-spacing:.04em}
+.bio-d p{color:var(--mute);font-size:15px;line-height:1.7;margin:0 0 16px}
+.bio-d .x{position:absolute;top:10px;right:14px;background:none;border:0;color:var(--dim);font-size:28px;line-height:1;cursor:pointer}
+.bio-d .x:hover{color:var(--gold)}
+@media(max-width:600px){.bio-d{padding:28px 22px}.bio-d .in{grid-template-columns:minmax(0,1fr)}.bio-d img{width:120px}}
