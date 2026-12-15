@@ -135,3 +135,4 @@ footer{border-top:1px solid var(--line);padding:36px 0 48px}
 .bio-d .x{position:absolute;top:10px;right:14px;background:none;border:0;color:var(--dim);font-size:28px;line-height:1;cursor:pointer}
 .bio-d .x:hover{color:var(--gold)}
 @media(max-width:600px){.bio-d{padding:28px 22px}.bio-d .in{grid-template-columns:minmax(0,1fr)}.bio-d img{width:120px}}
+.team .pl{display:inline-block;margin-top:6px}
