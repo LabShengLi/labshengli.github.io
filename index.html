@@ -1,0 +1,211 @@
+---
+---
+{%- assign lab = site.data.lab -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sheng Li Lab | Keck School of Medicine of USC</title>
+<meta name="claude:search" content="Website for a computational biology lab at USC that uses AI and multi-omics to study aging blood stem cells, DNA methylation and leukemia. Visitors read the mission, research directions, team, publications, software and news. Deep wine-red USC editorial design with large serif headlines, champagne-gold italic accents and an animated clone-lineage tree.">
+<meta name="description" content="{{ site.description }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..500;1,9..144,300..500&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div id="progress"></div>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#home">Li Lab <small>Keck School of Medicine of USC</small></a>
+    <nav class="scroll">
+      <a href="#research">Research</a><a href="#publications">Publications</a><a href="#people">People</a><a href="#software">Software</a><a href="#news">News</a><a href="#media">Media</a><a href="#join">Join</a>
+    </nav>
+  </div>
+</header>
+
+<section id="home" class="hero">
+  <svg class="tree" viewBox="0 0 600 480" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+    <g fill="none" stroke-linecap="round">
+      <path class="b1" d="M40 240 C160 240 160 130 270 130 M40 240 C160 240 160 350 270 350"/>
+      <path class="b2" d="M270 130 C350 130 350 70 440 70 M270 130 C350 130 350 185 440 185 M270 350 C350 350 350 300 440 300 M270 350 C350 350 350 415 440 415"/>
+      <path class="b3" d="M440 70 C500 70 500 40 570 40 M440 70 C500 70 500 98 570 98 M440 185 C500 185 500 158 570 158 M440 185 C500 185 500 212 570 212 M440 300 C500 300 500 272 570 272 M440 415 C500 415 500 388 570 388 M440 415 C500 415 500 444 570 444"/>
+      <path class="hot" d="M40 240 C160 240 160 350 270 350 C350 350 350 300 440 300 C500 300 500 328 570 328"/>
+    </g>
+    <g class="n"><circle cx="40" cy="240" r="9"/><circle cx="270" cy="130" r="7"/><circle cx="440" cy="70" r="5"/><circle cx="440" cy="185" r="5"/><circle cx="440" cy="415" r="5"/><circle cx="570" cy="40" r="4"/><circle cx="570" cy="98" r="4"/><circle cx="570" cy="158" r="4"/><circle cx="570" cy="212" r="4"/><circle cx="570" cy="272" r="4"/><circle cx="570" cy="388" r="4"/><circle cx="570" cy="444" r="4"/></g>
+    <g class="g"><circle cx="270" cy="350" r="8"/><circle cx="440" cy="300" r="8"/><circle class="pulse" cx="570" cy="328" r="11"/></g>
+  </svg>
+  <div class="wrap hero-in">
+    <p class="kicker">{{ lab.affiliation }}</p>
+    <h1>{% assign parts = lab.hero | split: "*" %}{% for part in parts %}{% if forloop.index0 == 1 %}<em>{{ part }}</em>{% else %}{{ part }}{% endif %}{% endfor %}</h1>
+    {%- assign latest = site.data.news | first %}
+    <a class="pill" href="#news"><b>Lab news</b><span>{{ latest.date | date: "%Y" }}</span>{{ latest.text }}</a>
+  </div>
+  <p class="cue">Scroll</p>
+</section>
+
+<section class="band reveal">
+  <div class="wrap narrow">
+    <p class="kicker">Our mission</p>
+    <h2 class="big">{% assign parts = lab.mission | split: "*" %}{% for part in parts %}{% if forloop.index0 == 1 %}<em>{{ part }}</em>{% else %}{{ part }}{% endif %}{% endfor %}</h2>
+    <p class="lede">{{ lab.research_intro }}</p>
+  </div>
+</section>
+
+<section id="research" class="band reveal">
+  <div class="wrap">
+    <p class="kicker">What we study</p>
+    <h2 class="big">Research directions</h2>
+    <ol class="dirs">
+      {%- for a in lab.research_areas %}
+      <li><i>0{{ forloop.index }}</i><div><h3>{{ a.title }}</h3><p>{{ a.text }}</p></div></li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="band reveal">
+  <div class="wrap pi">
+    {%- assign pi = site.data.people.current | first %}
+    <img src="assets/img/{{ pi.photo }}" alt="Sheng Li">
+    <div>
+      <p class="kicker">Principal investigator</p>
+      <h2 class="big">Sheng Li, <em>PhD</em></h2>
+      {%- for para in lab.pi_bio %}
+      <p>{{ para }}</p>
+      {%- endfor %}
+      <h3 class="yr">Selected honors</h3>
+      <ul class="honors">
+        {%- for a in lab.honors %}<li><time>{{ a.year }}</time><span>{{ a.name }}</span></li>{%- endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="publications" class="band reveal">
+  <div class="wrap">
+    <p class="kicker">Selected and recent work</p>
+    <h2 class="big">Publications</h2>
+    {%- for g in site.data.publications %}
+    {%- if forloop.index > 4 %}<details class="yr"><summary>{{ g.year }}</summary>{% else %}<h3 class="yr">{{ g.year }}</h3>{% endif %}
+    <ol class="pubs">
+      {%- for p in g.items %}
+      <li>{%- capture jt %}. {{ p.journal }}.{% endcapture %}{%- capture jh %}. <em class="jr">{{ p.journal }}</em>.{% endcapture %}{{ p.cite | replace: "Li S,", "<b>Li S</b>," | replace: "Li S.", "<b>Li S</b>." | replace_first: jt, jh }}
+        {%- if p.note %} <em>{{ p.note }}</em>{% endif %}
+        {%- if p.pmid %} <a href="https://pubmed.ncbi.nlm.nih.gov/{{ p.pmid }}/">PubMed &rarr;</a>{% elsif p.doi %} <a href="https://doi.org/{{ p.doi }}">DOI &rarr;</a>{% endif %}</li>
+      {%- endfor %}
+    </ol>
+    {%- if forloop.index > 4 %}</details>{% endif %}
+    {%- endfor %}
+    <p class="more"><a href="https://pubmed.ncbi.nlm.nih.gov/?term=Li+Sheng%5Bau%5D+AND+%28Jackson+Laboratory%5Bad%5D+OR+Southern+California%5Bad%5D+OR+Cornell%5Bad%5D%29&sort=date">All publications on PubMed &rarr;</a></p>
+  </div>
+</section>
+
+<section id="people" class="band reveal">
+  <div class="wrap">
+    <p class="kicker">The team</p>
+    <h2 class="big">People</h2>
+    <div class="team">
+      {%- for p in site.data.people.current %}
+      <figure>
+        {%- if p.photo != "" and p.photo %}<img src="assets/img/{{ p.photo }}" alt="{{ p.name }}">{% else %}<span class="ini" aria-hidden="true">{{ p.name | slice: 0 }}</span>{% endif %}
+        <figcaption><b>{{ p.name }}</b>{{ p.role }}</figcaption>
+      </figure>
+      {%- endfor %}
+    </div>
+    <details class="alum"><summary>Alumni</summary>
+    <ul>
+      {%- for p in site.data.people.alumni %}
+      <li><b>{{ p.name }}</b>{{ p.role }}{% if p.years != "" %} · {{ p.years }}{% endif %}</li>
+      {%- endfor %}
+    </ul>
+    </details>
+  </div>
+</section>
+
+<section id="software" class="band reveal">
+  <div class="wrap">
+    <p class="kicker">Open-source AI and tools</p>
+    <h2 class="big">Software</h2>
+    <div class="soft">
+      {%- for s in site.data.software %}
+      <a href="{{ s.url }}"><i>{{ s.year }}</i><b>{{ s.name }} <span>&rarr;</span></b><p>{{ s.text }}</p></a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section id="news" class="band reveal">
+  <div class="wrap">
+    <p class="kicker">What's new</p>
+    <h2 class="big">Lab news</h2>
+    <ul class="news">
+      {%- for n in site.data.news limit: 7 %}
+      <li><div><time>{{ n.date | date: "%Y" }}</time><i>{{ n.tag }}</i></div><p>{{ n.text }}</p></li>
+      {%- endfor %}
+    </ul>
+    <details class="alum"><summary>All news</summary>
+    <ul class="news">
+      {%- for n in site.data.news offset: 7 %}
+      <li><div><time>{{ n.date | date: "%Y" }}</time><i>{{ n.tag }}</i></div><p>{{ n.text }}</p></li>
+      {%- endfor %}
+    </ul>
+    </details>
+  </div>
+</section>
+
+<section id="media" class="band reveal">
+  <div class="wrap">
+    <p class="kicker">Press</p>
+    <h2 class="big">In the media</h2>
+    <ul class="news media">
+      {%- for m in site.data.media %}
+      <li><div><time>{{ m.date }}</time><i>{{ m.outlet }}</i></div><p><a href="{{ m.url }}">{{ m.title }} <span>&rarr;</span></a></p></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section id="join" class="band reveal">
+  <div class="wrap narrow">
+    <p class="kicker">Join us</p>
+    <h2 class="big">Curious about <em>AI, aging and blood?</em></h2>
+    <p class="lede">{{ lab.join }}</p>
+    {%- if lab.email != "" %}<a class="btn" href="mailto:{{ lab.email }}">{{ lab.email }}</a>{% endif %}
+  </div>
+</section>
+
+<section class="band reveal">
+  <div class="wrap">
+    <p class="kicker">Support</p>
+    <h2 class="big">Funders</h2>
+    <ul class="funders">
+      {%- for f in lab.funders %}<li><i>{{ f.org }}</i><b>{{ f.name }}</b></li>{%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap foot">
+    <address>{% for line in lab.contact %}{{ line }}{% unless forloop.last %} · {% endunless %}{% endfor %}</address>
+    <p><a href="{{ lab.github }}">GitHub</a> · <a href="{{ lab.x }}">X @shenglilab</a></p>
+  </div>
+</footer>
+
+<script>
+{
+  const bar = document.getElementById('progress');
+  const onScroll = () => {
+    const h = document.documentElement;
+    bar.style.width = (100 * h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) + '%';
+  };
+  addEventListener('scroll', onScroll, {passive: true});
+  onScroll();
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: 0.08});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+}
+</script>
+</body>
+</html>

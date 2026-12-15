@@ -1,0 +1,33 @@
+# Newest first. date: YYYY-MM-DD
+- {date: 2026-10-14, tag: Talk, text: "Sheng spoke on verified AI agents to accelerate cancer research at the 4th Annual USC Norris Cancer Research Day, themed AI across the cancer continuum."}
+- {date: 2026-10-13, tag: Publication, text: "Our LongVerse preprint shows that verified AI agents can run Nanopore and PacBio DNA methylation analysis from a single sentence, matching expert results. Congratulations Yang and Qiuyang!"}
+- {date: 2026-05-01, tag: Grant, text: "We received a new NIH NIGMS Maximizing Investigators' Research Award (R35) on computational interrogation of epigenetic regulation in cellular plasticity and heterogeneity."}
+- {date: 2025-10-01, tag: Publication, text: "Our SenNet Consortium review on computational multi-omics for cellular senescence, led by Sheng, was published in Nature Genetics and featured by USC Norris."}
+- {date: 2024-07-01, tag: Award, text: "Sheng received the Leukemia & Lymphoma Society Scholar Award."}
+- {date: 2024-07-01, tag: Service, text: "The lab moved to USC. Sheng joined the Keck School of Medicine and USC Norris Comprehensive Cancer Center, and became co-leader of the Epigenetic Regulation in Cancer Program."}
+- {date: 2023-09-11, tag: Grant, text: "We are honored to receive a U01 grant from the NHGRI MorPhiC Consortium!"}
+- {date: 2023-09-01, tag: Grant, text: "We received a supplemental grant from the NCI/NIA OncoAging Consortium on cellular senescence and HSC clonal evolution during aging."}
+- {date: 2023-01-11, tag: Award, text: "Emma Wade, a 2022 summer student in our lab, was awarded a Churchill Scholarship to study at Cambridge University. Congratulations Emma!"}
+- {date: 2022-10-27, tag: Award, text: "Yang Liu's abstract was selected as a Reviewers' Choice Abstract (top 10%) at the American Society of Human Genetics Annual Meeting 2022. Congratulations Yang!"}
+- {date: 2022-09-15, tag: Grant, text: "We received an R56 grant with Dr. Hideyuki Oguro and Dr. Jennifer Trowbridge from NIH/NIA."}
+- {date: 2022-08-15, tag: Grant, text: "The Jackson Laboratory received a U54 center grant for Senescence Tissue Mapping from NIH/NIA, with Sheng leading the Data Analysis Core."}
+- {date: 2021-10-28, tag: Service, text: "Sheng served as a reviewer for NIH/NCI's Innovative Molecular Analysis Technologies program."}
+- {date: 2021-10-18, tag: Publication, text: "Our survey of DNA methylation-calling tools for Oxford Nanopore sequencing was published in Genome Biology. Congratulations Yang, Wojciech and Ziwei!"}
+- {date: 2021-09-23, tag: Grant, text: "We received a U01 grant with Dr. James DeGregori from NIH/NCI."}
+- {date: 2021-01-11, tag: Publication, text: "Our paper on epihet for intra-tumoral epigenetic heterogeneity was published in Scientific Reports. Congratulations Xiaowen!"}
+- {date: 2020-12-24, tag: Publication, text: "CUP-AI-Dx was highlighted as the best oncology paper in EBioMedicine's Commentary 2020: A year to remember."}
+- {date: 2020-11-01, tag: Publication, text: "CUP-AI-Dx was published in EBioMedicine. Congratulations Yue!"}
+- {date: 2020-09-23, tag: Award, text: "Yang Liu won first place at the fourth annual UConn Health / Jackson Laboratory Postdoc Research Week. Congratulations Yang!"}
+- {date: 2020-09-16, tag: Publication, text: "Our paper showing that somatic mutations drive specific but reversible epigenetic heterogeneity states in AML was published in Cancer Discovery. Congratulations Xiaowen!"}
+- {date: 2020-07-10, tag: Publication, text: "ChIA-PIPE was published in Science Advances."}
+- {date: 2020-06-17, tag: Publication, text: "Our paper on TET2 deficiency in the germinal center B-cell epigenome was published in Science Advances. Congratulations Wojciech and Xiaowen!"}
+- {date: 2020-06-05, tag: Service, text: "Sheng joined the editorial board of Science Advances as an Associate Editor."}
+- {date: 2020-03-10, tag: Award, text: "Sheng was named a 2020 NextGen Star by the American Association for Cancer Research (AACR)."}
+- {date: 2020-03-03, tag: Publication, text: "Our paper on predicting genomic sub-compartments from Hi-C data was published in Nature Communications. Congratulations Haitham!"}
+- {date: 2019-09-17, tag: Award, text: "Wojciech Rosikiewicz won first place at the third annual UConn Health / Jackson Laboratory Postdoc Research Day."}
+- {date: 2019-08-01, tag: Grant, text: "We received a Maximizing Investigators' Research Award (MIRA, R35) from NIH/NIGMS!"}
+- {date: 2018-12-08, tag: Publication, text: "Our paper showing that TET2 deficiency promotes B-cell lymphomagenesis was published in Cancer Discovery. Congratulations Wojciech!"}
+- {date: 2018-07-07, tag: Talk, text: "Haitham Ashoor gave a selected talk at ISMB 2018."}
+- {date: 2017-12-07, tag: Talk, text: "Xiaowen Chen gave a selected talk at ASH 2017."}
+- {date: 2017-04-23, tag: Grant, text: "We received a pilot project award from The Jackson Laboratory Cancer Center."}
+- {date: 2017-01-01, tag: Grant, text: "Sheng received a New Investigator Award from the Leukemia Research Foundation."}

@@ -1,0 +1,7 @@
+title: Sheng Li Lab for Computational Biology
+description: AI and computational biology of aging hematopoiesis, clonal evolution and cancer epigenetic heterogeneity at the Keck School of Medicine of USC.
+url: https://www.shenglilab.com
+exclude:
+  - README.md
+  - build_preview.py
+  - _preview

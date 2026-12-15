@@ -1,0 +1,122 @@
+# photo: file name in assets/img/ (leave empty to show initials)
+current:
+  - name: Sheng Li, Ph.D.
+    role: Principal Investigator
+    photo: "sheng-li.jpg"
+  - name: Yang Liu, Ph.D.
+    role: Research Scientist
+    photo: "yang-liu.jpg"
+  - name: Qiuyang Zhang
+    role: PhD Student
+    photo: ""
+  - name: Kailiang Qian
+    role: PhD Student
+    photo: ""
+  - name: Yueshan Liang
+    role: PhD Student
+    photo: ""
+  - name: Ran Zhu
+    role: Master's Student
+    photo: ""
+  - name: Xunxuan Chen
+    role: Master's Student
+    photo: ""
+  - name: Yikai Tu
+    role: Master's Student
+    photo: ""
+  - name: Yuxi Li
+    role: Master's Student
+    photo: ""
+  - name: William Chang
+    role: Master's Student
+    photo: ""
+
+# Newest first. years: time in the lab (leave empty if unknown)
+alumni:
+  - name: Hao Zu
+    role: Master's Student (USC)
+    years: "2026"
+  - name: Kielsa Chang
+    role: Master's Student (USC)
+    years: "2026"
+  - name: Yi Wang
+    role: Master's Student (USC)
+    years: "2025–2026"
+  - name: Jinwu Li
+    role: Master's Student (USC)
+    years: "2025–2026"
+  - name: Mingze Tang
+    role: Master's Student (USC)
+    years: "2025–2026"
+  - name: Daphne Wong
+    role: Master's Student (USC)
+    years: "2025–2026"
+  - name: Sri Anandraj
+    role: Undergraduate Student (USC)
+    years: "2025"
+  - name: Akansha Sallakonda
+    role: Undergraduate Student (USC)
+    years: "2025"
+  - name: Ziwei Pan, MS
+    role: PhD Student (UConn Health)
+    years: "2018–2024"
+  - name: Amanda Lazarus
+    role: Research Administrative Assistant (JAX)
+    years: ""
+  - name: Xiaowen Chen, Ph.D.
+    role: Research Scientist (JAX)
+    years: ""
+  - name: Abhishek Agarwal, Ph.D.
+    role: Postdoctoral Associate (JAX)
+    years: ""
+  - name: Yue Zhao, Ph.D.
+    role: Assistant Computational Scientist (JAX)
+    years: ""
+  - name: Shilpita Karmakar, Ph.D.
+    role: Postdoctoral Associate (JAX)
+    years: ""
+  - name: Dylan Agyemang
+    role: Undergraduate, Summer Student Program (JAX)
+    years: "2023"
+  - name: Emma Wade
+    role: Undergraduate, Summer Student Program (JAX)
+    years: "2022"
+  - name: Thatcher Slocum
+    role: High School Student, Academic Year Fellow Program (JAX)
+    years: "2021"
+  - name: Lasya Karuturi
+    role: High School Student, Academic Year Fellow Program (JAX)
+    years: "2021"
+  - name: Noah Fields
+    role: Undergraduate, Academic Year Fellow Program (JAX)
+    years: "2020"
+  - name: Rithik Rayi
+    role: Undergraduate, Summer Student Program (JAX)
+    years: "2020"
+  - name: Lei Zhao, Ph.D.
+    role: Visiting Scientist (JAX)
+    years: ""
+  - name: Ahmed Abbas, Ph.D.
+    role: Postdoctoral Associate (JAX)
+    years: ""
+  - name: Haitham Ashoor, Ph.D.
+    role: Associate Computational Scientist (JAX)
+    years: ""
+  - name: Wojciech Rosikiewicz, Ph.D.
+    role: Postdoctoral Associate (JAX)
+    years: ""
+  - name: Parveen Kumar, Ph.D.
+    role: Assistant Computational Scientist (JAX)
+    years: ""
+  - name: Jiahui Wang, MS
+    role: Research Data Analyst I (JAX)
+    years: ""
+  - name: Ryan Musich
+    role: Undergraduate, Summer Student Program (JAX)
+    years: "2017"
+  - name: Scott Connors
+    role: MD Student (Weill Cornell)
+    years: "2014–2015"
+  - name: Nathaniel Campbell
+    role: MD Student (Weill Cornell)
+    years: "2013"

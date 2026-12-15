@@ -1,0 +1,246 @@
+# Newest year first. Within a year, newest first.
+# cite: full citation text ("Li S" is bolded automatically)
+# pmid / doi / url: optional link targets (first one present is used)
+# note: optional line in italics (co-first, highlights)
+# Entries marked "# PubMed 2026-12" were added automatically and need checking.
+
+- year: Preprints
+  items:
+    - cite: "Alizadeh E, Zhao Y, Domanskyi S, Baker D, Luo D, Flynn WF, Ucar D, Chuang JH, Courtois E, White BS, Rosenthal N, Robson P, Korstanje R, Li S, Mahoney JM. Sc-HistoMorphomics: a general framework for high-throughput, multimodal profiling of nuclear morphology in tissues. bioRxiv. 2026."
+      journal: bioRxiv
+      pmid: 43100739   # PubMed 2026-12
+    - cite: "Liu Y, Zhang Q, Li S. LongVerse: verified AI agents for Nanopore and PacBio DNA methylation analysis. bioRxiv. 2026."
+      journal: bioRxiv
+      pmid: 42995752   # PubMed 2026-12
+    - cite: "De Dominici M, Qian K, Chen X, Liu Y, Zhang Q, Chavez JS, Chen X, Roeder T, Oguro H, Pietras E, DeGregori J, Li S. Transcriptional heterogeneity predicts and enables clonal selection in ageing haematopoiesis. Research Square. 2026."
+      journal: Research Square
+      pmid: 42396490   # PubMed 2026-12
+    - cite: "De Dominici M, Naddaf L, Varesi A, Goodspeed A, Hoag B, Zaberezhnyy V, Menzel J, Liu Y, Xie S, Li S, DeGregori J. Hematopoietic stem cell aging promotes TET2 clonal hematopoiesis. Research Square. 2026."
+      journal: Research Square
+      pmid: 41727568   # PubMed 2026-12
+    - cite: "Liu Y, Taha HB, Zhang Q, Pan Z, Chatzipantsiou C, Wade E, Slocum T, Karuturi L, Zhao Y, Karmakar S, Li S. NANOME: a Nextflow pipeline for haplotype-aware allele-specific consensus DNA methylation detection by nanopore long-read sequencing. bioRxiv. 2025."
+      journal: bioRxiv
+      pmid: 40631091   # PubMed 2026-12
+    - cite: "Zhao Y, Alizadeh E, Liu Y, Xu M, Mahoney M, Li S. Inferring single-cell spatial gene expression with tissue morphology via explainable deep learning. bioRxiv. 2024."
+      journal: bioRxiv
+      pmid: 38915550
+    - cite: "Zhao Y, Ansarullah, Kumar P, Mahoney JM, He H, Baker C, George J, Li S. Causal network perturbation analysis identifies known and novel type-2 diabetes driver genes. bioRxiv. 2024."
+      journal: bioRxiv
+      pmid: 38826370
+
+- year: "2026"
+  items:
+    - cite: "Ghamlouch H, Degaud M, Della-Valle V, Eeckhoutte A, Armand M, Joudat A, Decaudin C, Dominguez PM, Rosikiewicz W, Pawlikowska P, Darwiche W, Mouly E, Li S, Melnick AM, Aoufouchi S, Bernard OA. Tet2 deficiency promotes IgG1+ B-cell expansion and differentiation blockade through deregulation of the Nfkbia-c-Rel axis. HemaSphere. 2026;10(1):e70296."
+      journal: HemaSphere
+      pmid: 41536808   # PubMed 2026-12
+
+- year: "2025"
+  items:
+    - cite: "Li S, Agudelo Garcia PA, Aliferis C, et al., SenNet Consortium. Advancing biological understanding of cellular senescence with computational multiomics. Nature Genetics. 2025;57(10):2381-2394."
+      journal: Nature Genetics
+      pmid: 40954249   # PubMed 2026-12
+      note: Part of the Nature SenNet Collection.
+    - cite: "Adli M, Przybyla L, Burdett T, et al., MorPhiC Consortium. MorPhiC Consortium: towards functional characterization of all human genes. Nature. 2025;638(8050):351-359."
+      journal: Nature
+      pmid: 39939790   # PubMed 2026-12
+
+- year: "2024"
+  items:
+    - cite: "Zhao Y, Agyemang D, Liu Y, Mahoney M, Li S. Quantifying interpretation reproducibility in Vision Transformer models with TAVAC. Science Advances. 2024;10(51):eabg0264."
+      journal: Science Advances
+      pmid: 39705362
+    - cite: "Naddaf L, Li S. Deciphering aging, genetic, and epigenetic heterogeneity in cancer evolution: towards personalized precision preventative medicine. Aging and Cancer."
+      journal: Aging and Cancer
+    - cite: "Wang B, Wang L, Gasek NS, Kuo CL, Nie J, Kim T, Yan P, Zhu J, Torrance BL, Zhou Y, Flores LC, Allen C, Andrade AM, Guo C, Cohn RL, Jellison ER, Bartley JM, Kuchel GA, Li S, Pirtskhalava T, Tchkonia T, Yadav S, Haynes L, Kirkland JL, Ikeno Y, Xu M. Intermittent clearance of p21-highly-expressing cells extends lifespan and confers sustained benefits to health and physical function. Cell Metabolism. 2024;36(8):1795-1805.e6."
+      journal: Cell Metabolism
+      pmid: 39111286
+    - cite: "Katebi A, Chen X, Ramirez D, Li S, Lu M. Data-driven modeling of core gene regulatory network underlying leukemogenesis in IDH mutant AML. NPJ Systems Biology and Applications. 2024;10(1):38."
+      journal: NPJ Systems Biology and Applications
+      pmid: 38594351
+
+- year: "2023"
+  items:
+    - cite: "Anczukow O, Airhart S, Chuang JH, Coussens LM, Kuchel GA, Korstanje R, Li S, Lucido AL, McAllister SS, Politi K, Polyak K, Ratliff T, Ren G, Trowbridge JJ, Ucar D, Palucka K. Challenges and opportunities for modeling aging and cancer. Cancer Cell. 2023;41(4):641-645."
+      journal: Cancer Cell
+      pmid: 37001528
+    - cite: "Li S. Inferring the cancer cellular epigenome heterogeneity via DNA methylation patterns. Cancer Treatment and Research. 2023;190:375-393."
+      journal: Cancer Treatment and Research
+      pmid: 38113008
+
+- year: "2022"
+  items:
+    - cite: "Su K, Katebi A, Kohar V, Clauss B, Gordin D, Qin ZS, Karuturi RKM, Li S, Lu M. NetAct: a computational platform to construct core transcription factor regulatory networks using gene activity. Genome Biology. 2022;23(1):270."
+      journal: Genome Biology
+      pmid: 36575445
+    - cite: "Antel M, Raj R, Masoud MYG, Pan Z, Li S, Mellone BG, Inaba M. Interchromosomal interaction of homologous Stat92E alleles regulates transcriptional switch during stem-cell differentiation. Nature Communications. 2022;13(1):3981."
+      journal: Nature Communications
+      pmid: 35810185
+
+- year: "2021"
+  items:
+    - cite: "Liu Y, Rosikiewicz W, Pan Z, Jillette N, Wang P, Taghbalout A, Foox J, Mason CE, Carroll M, Cheng A, Li S. DNA methylation-calling tools for Oxford Nanopore sequencing: a survey and human epigenome-wide evaluation. Genome Biology. 2021;22(1):295."
+      journal: Genome Biology
+      pmid: 34663425
+      note: First systematic benchmark of nanopore methylation calling; cover art of the Genome Biology Long Read Sequencing Collection.
+    - cite: "Landay A, Bartley J, Banerjee D, Hargis G, Haynes L, Keshavarzian A, Kuo CL, Kwon OS, Li S, Li S, Oh J, Ozbolat IT, Ucar D, Xu M, Yao X, Unutmaz D, Kuchel GA. Network topology of biological aging and geroscience-guided approaches to COVID-19. Frontiers in Aging. 2021;2:695218."
+      journal: Frontiers in Aging
+      pmid: 35128530
+    - cite: "Chen X, Ashoor H, Musich R, Wang J, Zhang M, Zhang C, Lu M, Li S. epihet for intra-tumoral epigenetic heterogeneity analysis and visualization. Scientific Reports. 2021;11(1):376."
+      journal: Scientific Reports
+      pmid: 33432081
+
+- year: "2020"
+  items:
+    - cite: "Malkani S, Chin CR, Cekanaviciute E, et al., Li S, et al., Mason CE, Beheshti A. Circulating miRNA spaceflight signature reveals targets for countermeasure development. Cell Reports. 2020:108448."
+      journal: Cell Reports
+      pmid: 33242410
+    - cite: "Zhao Y, Pan Z, Namburi S, Pattison A, Posner A, Balachander S, Paisie CA, Reddi HV, Rueter J, Gill AJ, Fox S, Raghav KPS, Flynn WF, Tothill RW, Li S, Karuturi RKM, George J. CUP-AI-Dx: a tool for inferring cancer tissue of origin and molecular subtype using RNA gene-expression data and artificial intelligence. EBioMedicine. 2020;61:103030."
+      journal: EBioMedicine
+      pmid: 33039710
+      note: Named a best oncology paper of 2020 by EBioMedicine.
+    - cite: "Li P, Lu M, Shi J, Gong Z, Hua L, Li Q, Lim B, Zhang XH, Chen X, Li S, Shultz LD, Ren G. Lung mesenchymal cells elicit lipid storage in neutrophils that fuel breast cancer lung metastasis. Nature Immunology. 2020;21(11):1444-1455."
+      journal: Nature Immunology
+      pmid: 32958928
+    - cite: "Tong L, Wu PY, Phan JH, et al., Li S, et al., Wang MD. Impact of RNA-seq data analysis algorithms on gene expression estimation and downstream prediction. Scientific Reports. 2020;10(1):17925."
+      journal: Scientific Reports
+      pmid: 33087762
+    - cite: "Li S, Chen X, Wang J, Meydan C, Glass JL, Shih AH, Delwel R, Levine RL, Mason CE, Melnick AM. Somatic mutations drive specific, but reversible epigenetic heterogeneity states in AML. Cancer Discovery. 2020;10(12):1934-1949."
+      journal: Cancer Discovery
+      pmid: 32938585
+    - cite: "Lee B, Wang J, Cai L, Kim M, Namburi S, Tjong H, Feng Y, Wang P, Tang Z, Abbas A, Wei C, Ruan Y, Li S. ChIA-PIPE: a fully automated pipeline for comprehensive ChIA-PET data analysis and visualization. Science Advances. 2020;6(28):eaay2078."
+      journal: Science Advances
+      pmid: 32832596
+    - cite: "Karlebach G, Hansen P, Veiga DF, Steinhaus R, Danis D, Li S, Anczukow O, Robinson PN. HBA-DEALS: accurate and simultaneous identification of differential expression and splicing using hierarchical Bayesian analysis. Genome Biology. 2020;21(1):171."
+      journal: Genome Biology
+      pmid: 32660516
+    - cite: "Rosikiewicz W, Chen X, Dominguez PM, Ghamlouch H, Aoufouchi S, Bernard OA, Melnick A, Li S. TET2 deficiency reprograms the germinal center B-cell epigenome and silences genes linked to lymphomagenesis. Science Advances. 2020;6(25):eaay5872."
+      journal: Science Advances
+      pmid: 32596441
+    - cite: "Du M, Jillette N, Zhu JJ, Li S, Cheng AW. CRISPR artificial splicing factors. Nature Communications. 2020;11(1):2973."
+      journal: Nature Communications
+      pmid: 32532987
+    - cite: "Zhang Z, Zhou C, Li X, et al., Li S, et al., Sawyers CL, Mu P. Loss of CHD1 promotes heterogeneous mechanisms of resistance to AR-targeted therapy via chromatin dysregulation. Cancer Cell. 2020;37(4):584-598.e11."
+      journal: Cancer Cell
+      pmid: 32220301
+    - cite: "Ashoor H, Chen X, Rosikiewicz W, Wang J, Ruan Y, Li S. Graph embedding resolves genomic sub-compartments and powers deep neural network predictive model. Nature Communications. 2020;11(1):1173."
+      journal: Nature Communications
+      pmid: 32127534
+    - cite: "Parsa S, Ortega-Molina A, Ying HY, et al., Li S, Birsoy K, Melnick AM, Wendel HG. The serine hydroxymethyltransferase-2 (SHMT2) initiates lymphoma development through epigenetic tumor suppressor silencing. Nature Cancer. 2020;1:653-664."
+      journal: Nature Cancer
+    - cite: "Somarelli JA, Gardner H, Cannataro VL, et al., Li S, et al., DeGregori J, Townsend JP. Molecular biology and evolution of cancer: from discovery to action. Molecular Biology and Evolution. 2020;37(2):320-326."
+      journal: Molecular Biology and Evolution
+      pmid: 31642480
+
+- year: "2019"
+  items:
+    - cite: "Taghbalout A, Du M, Jillette N, Rosikiewicz W, Rath A, Heinen CD, Li S, Cheng AW. Enhanced CRISPR-based DNA demethylation by RNA-guided coupling methylcytosine oxidation and DNA repair pathways. Nature Communications. 2019;10(1):4296."
+      journal: Nature Communications
+      pmid: 31541098
+
+- year: "2018"
+  items:
+    - cite: "Dominguez PM, Ghamlouch H, Rosikiewicz W, et al., Bernard OA, Aoufouchi S, Li S, Shaknovich R, Melnick AM. TET2 deficiency causes germinal center hyperplasia, impairs plasma cell differentiation and promotes B-cell lymphomagenesis. Cancer Discovery. 2018;8(12):1632-1653."
+      journal: Cancer Discovery
+      pmid: 30274972
+      note: Highlighted in a Cancer Discovery commentary, "TET2 deficiency sets the stage for B-cell lymphoma".
+    - cite: "Zuo WL, Shenoy SA, Li S, et al., Mezey JG, Crystal RG. Ontology and biology of human small airway epithelial club cells. American Journal of Respiratory and Critical Care Medicine. 2018;198(11):1375-1388."
+      journal: American Journal of Respiratory and Critical Care Medicine
+      pmid: 29874100
+    - cite: "Rutherford SC, Fachel AA, Li S, et al., Betel D, Shaknovich R. Extracellular vesicles in DLBCL provide abundant clues to aberrant transcriptional programming and genomic alterations. Blood. 2018;132(7):e13-e23."
+      journal: Blood
+      pmid: 29967128
+
+- year: "2017"
+  items:
+    - cite: "Kleppe M, Spitzer MH, Li S, et al., Nolan GP, Levine RL. Jak1 integrates cytokine sensing to regulate hematopoietic stem cell function and stress hematopoiesis. Cell Stem Cell. 2017;21(4):489-501.e7."
+      journal: Cell Stem Cell
+      pmid: 28965767
+    - cite: "Hassan C, Afshinnekoo E, Li S, Wu S, Mason CE. Genetic and epigenetic heterogeneity and the impact on cancer relapse. Experimental Hematology. 2017;54:26-30."
+      journal: Experimental Hematology
+      pmid: 28705639
+    - cite: "Alexa BR, McIntyre A, Alexander N, Burton AS, Castro-Wallace S, Chiu CY, John KK, Stahl SE, Li S, Mason CE. Nanopore detection of bacterial DNA base modifications. bioRxiv. 2017."
+      journal: bioRxiv
+      doi: 10.1101/127100
+
+- year: "2016"
+  items:
+    - cite: "Vijay P, McIntyre AB, Mason CE, Greenfield JP, Li S. Clinical genomics: challenges and opportunities. Critical Reviews in Eukaryotic Gene Expression. 2016;26(2):97-113."
+      journal: Critical Reviews in Eukaryotic Gene Expression
+      pmid: 27480773
+    - cite: "Li S, Garrett-Bakelman FE, Chung SS, Sanders MA, et al., Levine R, Melnick AM, Mason CE. Distinct evolution and dynamics of epigenetic and genetic heterogeneity in acute myeloid leukemia. Nature Medicine. 2016;22(7):792-799."
+      journal: Nature Medicine
+      pmid: 27322744
+      note: Highlighted by Nature Reviews Genetics and a Nature Medicine News & Views.
+    - cite: "Teng M, Love MI, Davis CA, et al., Li S, et al., Irizarry RA. A benchmark for RNA-seq quantification pipelines. Genome Biology. 2016;17:74."
+      journal: Genome Biology
+      pmid: 27107712
+    - cite: "Li S, Mason CE, Melnick AM. Genetic and epigenetic heterogeneity in acute myeloid leukemia. Current Opinion in Genetics & Development. 2016;36:100-106."
+      journal: Current Opinion in Genetics & Development
+      pmid: 27162099
+
+- year: "2014"
+  items:
+    - cite: "Li S, Garrett-Bakelman F, Perl AE, Luger SM, Zhang C, To BL, Lewis ID, Brown AL, D'Andrea RJ, Ross ME, Levine R, Carroll M, Melnick A, Mason CE. Dynamic evolution of clonal epialleles revealed by methclone. Genome Biology. 2014;15(9):472."
+      journal: Genome Biology
+      pmid: 25260792
+    - cite: "Munro SA, Lund SP, Pine PS, et al., Li S, et al., Salit M. Assessing technical performance in differential gene expression experiments with external spike-in RNA control ratio mixtures. Nature Communications. 2014;5:5125."
+      journal: Nature Communications
+      pmid: 25254650
+    - cite: "Su Z, Labaj P, Li S, et al., SEQC/MAQC-III Consortium. A comprehensive assessment of RNA-seq accuracy, reproducibility and information content by the Sequencing Quality Control Consortium. Nature Biotechnology. 2014;32(9):903-914."
+      journal: Nature Biotechnology
+      pmid: 25150838
+      note: Cover of Nature Biotechnology, September 2014; part of its Focus on RNA-seq quality control, with an editorial and News & Views.
+    - cite: "Li S, Labaj PP, Zumbo P, Sykacek P, Shi W, Shi L, Phan J, Wu PY, Wang M, Wang C, Thierry-Mieg D, Thierry-Mieg J, Kreil DP, Mason CE. Detecting and correcting systematic variation in large-scale RNA sequencing data. Nature Biotechnology. 2014;32(9):888-895."
+      journal: Nature Biotechnology
+      pmid: 25150837
+      note: Cover of Nature Biotechnology, September 2014; part of its Focus on RNA-seq quality control.
+    - cite: "Li S, Tighe SW, Nicolet CM, et al., Baldwin DA, Grills GS, Mason CE. Multi-platform assessment of transcriptome profiling using RNA-seq in the ABRF next-generation sequencing study. Nature Biotechnology. 2014;32(9):915-925."
+      journal: Nature Biotechnology
+      pmid: 25150835
+      note: Cover of Nature Biotechnology, September 2014; part of its Focus on RNA-seq quality control.
+    - cite: "Li S, Mason CE. The pivotal regulatory landscape of RNA modifications. Annual Review of Genomics and Human Genetics. 2014;15:127-150."
+      journal: Annual Review of Genomics and Human Genetics
+      pmid: 24898039
+
+- year: "2013"
+  items:
+    - cite: "Abdel-Wahab O, Gao J, Adli M, et al., Li S, et al., Aifantis I, Levine RL. Deletion of Asxl1 results in myelodysplasia and severe developmental defects in vivo. Journal of Experimental Medicine. 2013;210(12):2641-2659."
+      journal: Journal of Experimental Medicine
+      pmid: 24218140
+    - cite: "Engstrom PG, Steijger T, Sipos B, et al., Li S, et al., RGASP Consortium. Systematic evaluation of spliced alignment programs for RNA-seq data. Nature Methods. 2013;10(12):1185-1191."
+      journal: Nature Methods
+      pmid: 24185836
+    - cite: "Ricarte-Filho JC, Li S, Garcia-Rendueles ME, Montero-Conde C, Voza F, Knauf JA, Heguy A, Viale A, Bogdanova T, Thomas GA, Mason CE, Fagin JA. Identification of kinase fusion oncogenes in post-Chernobyl radiation-induced thyroid cancers. Journal of Clinical Investigation. 2013;123(11):4935-4944."
+      journal: Journal of Clinical Investigation
+      pmid: 24135138
+      note: Featured with a Journal of Clinical Investigation commentary.
+    - cite: "Li S, Garrett-Bakelman FE, Akalin A, Zumbo P, Levine R, To BL, Lewis ID, Brown AL, D'Andrea RJ, Melnick A, Mason CE. An optimized algorithm for detecting and annotating regional differential methylation. BMC Bioinformatics. 2013;14 Suppl 5:S10."
+      journal: BMC Bioinformatics
+      pmid: 23735126
+    - cite: "Meyer JA, Wang J, Hogan LE, et al., Li S, et al., Mason CE, Carroll WL. Relapse-specific mutations in NT5C2 in childhood acute lymphoblastic leukemia. Nature Genetics. 2013;45(3):290-294."
+      journal: Nature Genetics
+      pmid: 23377183
+    - cite: "Pipes L, Li S, Bozinoski M, et al., Mason CE, Katze MG. The non-human primate reference transcriptome resource (NHPRTR) for comparative functional genomics. Nucleic Acids Research. 2013;41(Database issue):D906-914."
+      journal: Nucleic Acids Research
+      pmid: 23203872
+
+- year: "2012"
+  items:
+    - cite: "Akalin A, Kormaksson M, Li S, Garrett-Bakelman FE, Figueroa ME, Melnick A, Mason CE. methylKit: a comprehensive R package for the analysis of genome-wide DNA methylation profiles. Genome Biology. 2012;13(10):R87."
+      journal: Genome Biology
+      pmid: 23034086
+
+- year: "2009-2011"
+  items:
+    - cite: "Zuo WL, Li S, Huang JH, Yang DL, Zhang G, Chen SL, Ruan YC, Ye KN, Cheng CH, Zhou WL. Sodium coupled bicarbonate influx regulates intracellular and apical pH in cultured rat caput epididymal epithelium. PLoS One. 2011;6(8):e22283."
+      journal: PLoS One
+      pmid: 21887217
+    - cite: "Zuo WL, Du JY, Huang JH, Li S, Zhang G, Chen SL, Ruan YC, Cheng CH, Zhou WL. Tyrosine phosphorylation modulates store-operated calcium entry in cultured rat epididymal basal cells. Journal of Cellular Physiology. 2011;226(4):1069-1073."
+      journal: Journal of Cellular Physiology
+      pmid: 20857412
+    - cite: "Zuo WL, Huang JH, Shan JJ, Li S, Wong PY, Zhou WL. Functional studies of acid transporter in cultured rat epididymal cell. Fertility and Sterility. 2010;93(8):2744-2749."
+      journal: Fertility and Sterility
+      pmid: 20362281
+    - cite: "Du JY, Zuo WL, Ruan YC, Yang ZH, Chen MH, Chen SL, Li S, Wu ZL, Xiang H, Zhou WL. Stimulating effects of dopamine on chloride transport across the rat caudal epididymal epithelium in culture. Biology of Reproduction. 2009;80(1):13-23."
+      journal: Biology of Reproduction
+      pmid: 18784353

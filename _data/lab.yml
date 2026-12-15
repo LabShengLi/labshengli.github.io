@@ -1,0 +1,96 @@
+# Home page text. Edit freely; blank lines are not needed.
+name: Sheng Li Lab
+tagline: AI-driven multi-omics for aging, blood and cancer
+affiliation: Keck School of Medicine of USC · Norris Comprehensive Cancer Center
+place: Los Angeles, CA
+# Big statements. Text inside * * is shown in the accent colour (italic).
+hero: AI and multi-omics to decode how *aging reshapes* our blood.
+mission: Using AI to turn biological data into *early answers* for leukemia and aging.
+funders:
+  - {org: NIH, name: National Institute of General Medical Sciences}
+  - {org: NIH, name: National Cancer Institute}
+  - {org: NIH, name: National Institute on Aging}
+  - {org: NIH, name: National Human Genome Research Institute}
+  - {org: LLS, name: Leukemia & Lymphoma Society}
+  - {org: LRF, name: Leukemia Research Foundation}
+
+pi_bio:
+  - >-
+    Dr. Sheng Li is a computational biologist who builds AI to understand how aging and somatic
+    mutations drive blood cancer. She is an Associate Professor of Cancer Biology and Quantitative and
+    Computational Biology at the Keck School of Medicine of USC and Program Co-Leader of Epigenetic
+    Regulation in Cancer (ERC) at the USC Norris Comprehensive Cancer Center.
+  - >-
+    AI is at the center of her research program. Her lab develops AI that scientists can trust:
+    verified AI agents that carry out complex sequencing analyses from a plain-language request,
+    deep learning and explainable models that connect tissue images to molecular states, and methods
+    that test whether what an AI model has learned is reproducible. These tools are designed to turn
+    the growing flood of single-cell, spatial and long-read multi-omics data into reliable biological
+    insight, and they are shared openly with the research community. Dr. Li also initiated and leads
+    the SenNet AI-readiness initiative, which connects large-scale biological datasets with the AI
+    research community.
+  - >-
+    Her lab applies these AI approaches to a central question in aging and cancer: how blood stem
+    cells change with age, how some mutant clones gain an advantage, and how clonal hematopoiesis
+    progresses to leukemia. By combining lineage tracing with multi-omics and AI, the lab aims to
+    predict which clones will expand and to find ways to prevent leukemia and extend healthy lifespan.
+  - >-
+    Dr. Li holds national leadership roles in team science and peer review. She chairs the NIH SenNet
+    Omics and Image-Mapping Working Group, which brings together about 100 investigators from 23
+    institutions, co-chairs the Steering Committee of the NIH OncoAging Consortium, and is a standing
+    member of the NIH Cancer Genetics Study Section. She has served as an Associate Editor of Science
+    Advances since 2020 and sits on the editorial board of Aging and Cancer.
+  - >-
+    Dr. Li earned her PhD in Computational Biology from Cornell University in 2014. She served as an Instructor of Bioinformatics at Weill
+    Cornell Medicine before joining The Jackson Laboratory in 2016, where she was promoted to Associate
+    Professor in 2022, and moved her lab to USC in 2024.
+
+honors:
+  - {year: "2024", name: "Leukemia & Lymphoma Society Scholar Award"}
+  - {year: "2023", name: "Cancer Warrior Award, University of Colorado Cancer Center"}
+  - {year: "2022", name: "Faculty Milestone Award, The Jackson Laboratory"}
+  - {year: "2021", name: "ENCODE Consortium Team Contribution Award, NIH"}
+  - {year: "2021", name: "Finalist, Stand Up To Cancer Health Equity Breakthrough Team Award"}
+  - {year: "2020", name: "AACR NextGen Star"}
+  - {year: "2019", name: "NIH NIGMS Maximizing Investigators' Research Award (renewed 2026)"}
+  - {year: "2017", name: "New Investigator Award, Leukemia Research Foundation"}
+  - {year: "2015", name: "WorldQuant Scholar, WorldQuant Foundation"}
+  - {year: "2014", name: "Ty Louis Campbell Fellow (2014 to 2016)"}
+
+research_intro: >-
+  We build AI that learns from single-cell, spatial and long-read multi-omics to understand how aging
+  and somatic mutations reshape hematopoietic stem cells, driving clonal hematopoiesis and leukemia.
+  We design and generate large datasets, develop deep learning models and verified AI agents to mine
+  them, and turn what we find into insights for leukemia prevention and precision medicine.
+
+research_areas:
+  - title: AI and computational methods
+    text: >-
+      The core of the lab: deep learning, explainable AI and verified AI agents that turn large-scale
+      omics and imaging data into interpretable biology, from predicting spatial gene expression from
+      tissue morphology to automating long-read methylation analysis, released as open-source software.
+  - title: AI-ready multi-omics and DNA methylation
+    text: >-
+      Single-cell, spatial and long-read (nanopore and PacBio) sequencing, generated and organized so
+      AI models can learn from it, to map epigenetic and transcriptional heterogeneity, with a
+      long-standing focus on DNA methylation, epigenetic clonality and 3D genome organization.
+  - title: Blood, disease and aging
+    text: >-
+      Applying these AI and computational approaches to ask how aging, inflammation and somatic
+      mutations such as TET2 reshape hematopoietic stem cells and drive clonal hematopoiesis and
+      leukemia, and how this knowledge can guide prevention and healthier aging.
+
+join: >-
+  We are recruiting postdoctoral fellows, and welcome computationally minded PhD, master's and
+  undergraduate students who want to build AI for biology, working with single-cell, spatial and
+  long-read multi-omics in aging and cancer. Please email Sheng Li with your CV
+  and a short note on your research interests.
+
+contact:
+  - Sheng Li, PhD
+  - Keck School of Medicine of USC
+  - 1450 Biggy Street
+  - Los Angeles, CA 90033, USA
+email: sheng.li@med.usc.edu   # leave empty to hide
+github: https://github.com/LabShengLi
+x: https://x.com/shenglilab

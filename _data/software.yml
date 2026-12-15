@@ -1,0 +1,49 @@
+# Newest first. year is shown on the card.
+- name: LongVerse
+  year: 2026
+  text: Verified AI agents for Nanopore and PacBio DNA methylation analysis, from raw signal to allele-specific methylation.
+  url: https://github.com/LabShengLi/LongVerse_tutorial
+- name: scCloneVar
+  year: 2026
+  text: Clone-wise heterogeneity and differential expression toolkit for single-cell data.
+  url: https://github.com/LabShengLi/scCloneVar
+- name: NANOME
+  year: 2025
+  text: DNA methylation calling pipeline for Oxford Nanopore sequencing.
+  url: https://github.com/LabShengLi/nanome
+- name: TAVAC
+  year: 2024
+  text: Metric for Vision Transformer overfitting on imaging datasets and the reproducibility of its interpretation.
+  url: https://github.com/LabShengLi/TAVAC
+- name: epihet
+  year: 2021
+  text: Bioconductor R package to assess intra-tumor epigenetic heterogeneity burden.
+  url: http://bioconductor.org/packages/devel/bioc/html/epihet.html
+- name: CUP-AI-Dx
+  year: 2020
+  text: Deep learning tool that infers a tumor's tissue of origin from its transcriptional signature.
+  url: https://github.com/TheJacksonLaboratory/CUP-AI-Dx
+- name: SCI
+  year: 2020
+  text: Graph embedding and deep neural network models that detect 3D genome sub-compartments from Hi-C data.
+  url: https://github.com/LabShengLi/sci
+- name: ChIA-PIPE
+  year: 2020
+  text: ENCODE ChIA-PET pipeline for comprehensive analysis and visualization.
+  url: https://github.com/TheJacksonLaboratory/chia_pipe
+- name: methclone
+  year: 2014
+  text: C++ program for epigenetic clonal shift analysis from bisulfite sequencing data.
+  url: https://code.google.com/p/methclone/
+- name: R-make
+  year: 2014
+  text: Distributed pipeline for RNA sequencing reads.
+  url: http://physiology.med.cornell.edu/faculty/mason/lab/r-make/index.html
+- name: eDMR
+  year: 2013
+  text: R package for differentially methylated region analysis with a bimodal normal model.
+  url: https://github.com/ShengLi/edmr
+- name: methylKit
+  year: 2012
+  text: R package for genome-wide DNA methylation and epigenetic sequencing profiles.
+  url: http://code.google.com/p/methylkit/
