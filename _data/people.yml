@@ -20,7 +20,9 @@ current:
     photo: ""
   - name: Ran Zhu
     role: Master's Student
-    photo: ""
+    photo: "Ran Zhu headshot.jpg"
+    bio: "Ran Zhu is a master's student in Cancer Genomics and Bioinformatics at USC, with a B.Sc. in Molecular Biology and Genetics from the University of Toronto. In the lab, she uses Xenium spatial transcriptomics to study retinal cells in age-related macular degeneration and senescent cells in human lung tissue. Outside the lab, she loves traveling and exploring new places."
+    linkedin: https://www.linkedin.com/in/ran-zhu-390961294/
   - name: Xunxuan Chen
     role: Master's Student
     photo: ""
