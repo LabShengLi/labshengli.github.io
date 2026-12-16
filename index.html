@@ -75,6 +75,7 @@
       {%- for para in lab.pi_bio %}
       <p>{{ para }}</p>
       {%- endfor %}
+      {% if lab.scholar %}<p><a href="{{ lab.scholar }}">Google Scholar &rarr;</a></p>{% endif %}
       <h3 class="yr">Selected honors</h3>
       <ul class="honors">
         {%- for a in lab.honors %}<li><time>{{ a.year }}</time><span>{{ a.name }}</span></li>{%- endfor %}
@@ -198,7 +199,7 @@
 <footer id="contact">
   <div class="wrap foot">
     <address>{% for line in lab.contact %}{{ line }}{% unless forloop.last %} · {% endunless %}{% endfor %}</address>
-    <p><a href="{{ lab.github }}">GitHub</a> · <a href="{{ lab.x }}">X @shenglilab</a></p>
+    <p><a href="{{ lab.github }}">GitHub</a> · <a href="{{ lab.x }}">X @shenglilab</a>{% if lab.scholar %} · <a href="{{ lab.scholar }}">Google Scholar</a>{% endif %}</p>
   </div>
 </footer>
 
