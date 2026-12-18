@@ -77,7 +77,7 @@ details[open] summary::before{content:"− "}
 .team{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 24px;margin-bottom:40px}
 @media(max-width:700px){.team{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .team figure{margin:0}
-.team img,.ini{width:100%;aspect-ratio:1;object-fit:cover;display:block;border-radius:4px;margin-bottom:14px}
+.team img,.ini{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 15%;display:block;border-radius:4px;margin-bottom:14px}
 .ini{display:grid;place-items:center;background:linear-gradient(140deg,#5a0a0c,#240b0c);border:1px solid var(--line);color:var(--gold);font:400 64px var(--serif)}
 .team b{display:block;font:400 22px/1.15 var(--serif);color:var(--ink);margin-bottom:4px}
 .team figcaption{font:12px var(--mono);color:var(--dim);letter-spacing:.04em}
@@ -129,7 +129,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 48px}
 .bio-d{max-width:920px;width:calc(100% - 40px);background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:48px;cursor:default}
 .bio-d::backdrop{background:rgba(20,0,2,.72);backdrop-filter:blur(4px)}
 .bio-d .in{display:grid;grid-template-columns:240px minmax(0,1fr);gap:40px;align-items:start}
-.bio-d img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:4px;margin:0}
+.bio-d img{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 15%;border-radius:4px;margin:0}
 .bio-d h3{font-size:40px;margin:0 0 6px}
 .bio-d .r{font:12px var(--mono);color:var(--dim);margin:0 0 16px;letter-spacing:.04em}
 .bio-d p{color:var(--mute);font-size:17px;line-height:1.7;margin:0 0 16px}
