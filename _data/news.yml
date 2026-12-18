@@ -1,5 +1,7 @@
 # Newest first. date: YYYY-MM-DD
 - {date: 2026-11-20, tag: Talk, text: "Kielsa Chang and Yuxi Li presented their capstone projects at the Fall 2026 Student Symposium of the USC MS in Translational Biotechnology program: Kielsa on how aging and Tet2 deficiency change HSPC differentiation, and Yuxi on cell type annotation for Xenium AML data. Congratulations to both on graduating!"}
+- {date: 2026-11-01, tag: Seminar, text: "We hosted Ting Wang, PhD (Washington University School of Medicine in St. Louis) in the Department of Cancer Biology Seminar Series, speaking on transposable elements as drivers and targets in cancer."}
+- {date: 2026-11-01, tag: Seminar, text: "We hosted Leng Han, PhD (Indiana University School of Medicine) in the Department of Cancer Biology Seminar Series, speaking on harnessing data for precision medicine."}
 - {date: 2026-10-14, tag: Talk, text: "Sheng spoke on verified AI agents to accelerate cancer research at the 4th Annual USC Norris Cancer Research Day, themed AI across the cancer continuum."}
 - {date: 2026-10-13, tag: Publication, text: "Our LongVerse preprint shows that verified AI agents can run Nanopore and PacBio DNA methylation analysis from a single sentence, matching expert results. Congratulations Yang and Qiuyang!"}
 - {date: 2026-05-01, tag: Grant, text: "We received a new NIH NIGMS Maximizing Investigators' Research Award (R35) on computational interrogation of epigenetic regulation in cellular plasticity and heterogeneity."}
