@@ -17,7 +17,8 @@ current:
     photo: ""
   - name: Yueshan Liang
     role: PhD Student
-    photo: ""
+    photo: "YLiang.jpg"
+    bio: "Yueshan is a PhD student in the Quantitative and Computational Biology program with an M.S. in Biostatistics from Duke University and a B.S. in Bioengineering from UC San Diego. Her research focuses on developing explainable AI methods for spatial multiomics to study cancer and cellular senescence. Outside of the lab, she enjoys playing badminton, skiing, and hunting down the best boba place with friends, so feel free to ask her for boba recommendations around LA."
   - name: Ran Zhu
     role: Master's Student
     photo: "Ran Zhu headshot.jpg"
