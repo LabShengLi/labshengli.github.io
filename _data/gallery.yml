@@ -1,0 +1,13 @@
+# Photo groups for the Gallery section. Photos live in assets/img/.
+- label: At The Jackson Laboratory
+  photos:
+    - gallery-jax-01.jpg
+    - gallery-jax-02.jpg
+    - gallery-jax-03.jpg
+    - gallery-jax-04.jpg
+    - gallery-jax-05.jpg
+    - gallery-jax-06.jpg
+    - gallery-jax-07.jpg
+    - gallery-jax-08.jpg
+    - gallery-jax-09.jpg
+    - gallery-jax-10.jpg
