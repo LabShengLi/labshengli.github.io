@@ -21,7 +21,7 @@
   <div class="wrap bar">
     <a class="brand" href="#home">Li Lab <small>University of Southern California</small></a>
     <nav class="scroll">
-      <a href="#research">Research</a><a href="#publications">Publications</a><a href="#people">People</a><a href="#software">Software</a><a href="#news">News</a><a href="#media">Media</a><a href="#join">Join</a>
+      <a href="#research">Research</a><a href="#publications">Publications</a><a href="#people">People</a><a href="#software">Software</a><a href="#news">News</a><a href="#media">Media</a><a href="#gallery">Gallery</a><a href="#join">Join</a>
     </nav>
   </div>
 </header>
@@ -181,6 +181,21 @@
       {%- endfor %}
     </ul>
     </details>
+  </div>
+</section>
+
+<section id="gallery" class="band reveal">
+  <div class="wrap">
+    <p class="kicker">Lab life</p>
+    <h2 class="big">Gallery</h2>
+    {%- for g in site.data.gallery %}
+    <p class="glabel">{{ g.label }}</p>
+    <div class="gal">
+      {%- for f in g.photos %}
+      <a href="assets/img/{{ f }}"><img src="assets/img/{{ f }}" alt="Li Lab group photo, {{ g.label }}" loading="lazy"></a>
+      {%- endfor %}
+    </div>
+    {%- endfor %}
   </div>
 </section>
 
