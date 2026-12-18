@@ -1,4 +1,7 @@
 # Photo groups for the Gallery section. Photos live in assets/img/.
+- label: At USC
+  photos:
+    - gallery-usc-01.jpg
 - label: At The Jackson Laboratory
   photos:
     - gallery-jax-01.jpg
