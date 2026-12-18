@@ -137,3 +137,8 @@ footer{border-top:1px solid var(--line);padding:36px 0 48px}
 .bio-d .x:hover{color:var(--gold)}
 @media(max-width:600px){.bio-d{padding:28px 22px}.bio-d .in{grid-template-columns:minmax(0,1fr)}.bio-d img{width:120px}}
 .team .pl{display:inline-block;margin-top:6px}
+.glabel{font:500 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:28px 0 14px;padding-top:16px;border-top:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.gal a{display:block;overflow:hidden;border-radius:4px;background:var(--bg2)}
+.gal img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .3s}
+.gal a:hover img{transform:scale(1.03)}
