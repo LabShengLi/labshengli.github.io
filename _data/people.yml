@@ -12,9 +12,11 @@ current:
   - name: Qiuyang Zhang
     role: PhD Student
     photo: ""
-  - name: Kailiang Qian
+  - name: Kailiang (Elbert) Qian
     role: PhD Student
-    photo: ""
+    photo: "Kailiang_Qian_headshot.jpg"
+    bio: "Kailiang Qian is an incoming PhD student in the USC Molecular Medicine program and a computational biologist in the Li Lab. He received his M.S. in Translational Biotechnology from USC, where he moved from wet-lab training into single-cell data science. As part of the NIH OncoAging U01 Consortium, he uses CellTag-based clonal tracing and single-cell transcriptomics to follow individual hematopoietic stem cell clones in young and old environments, and applies machine learning to understand how aging reshapes clonal fitness and selection."
+    linkedin: https://www.linkedin.com/in/kailiang-qian-9ba01633a
   - name: Yueshan Liang
     role: PhD Student
     photo: "YLiang.jpg"
