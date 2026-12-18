@@ -170,10 +170,17 @@
     <p class="kicker">Press</p>
     <h2 class="big">In the media</h2>
     <ul class="news media">
-      {%- for m in site.data.media %}
+      {%- for m in site.data.media limit: 7 %}
       <li><div><time>{{ m.date }}</time><i>{{ m.outlet }}</i></div><p><a href="{{ m.url }}">{{ m.title }} <span>&rarr;</span></a></p></li>
       {%- endfor %}
     </ul>
+    <details class="alum"><summary>All media</summary>
+    <ul class="news media">
+      {%- for m in site.data.media offset: 7 %}
+      <li><div><time>{{ m.date }}</time><i>{{ m.outlet }}</i></div><p><a href="{{ m.url }}">{{ m.title }} <span>&rarr;</span></a></p></li>
+      {%- endfor %}
+    </ul>
+    </details>
   </div>
 </section>
 
