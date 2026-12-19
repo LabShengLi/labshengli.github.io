@@ -11,7 +11,7 @@ funders:
   - {org: NIH, name: National Cancer Institute}
   - {org: NIH, name: National Institute on Aging}
   - {org: NIH, name: National Human Genome Research Institute}
-  - {org: LLS, name: Leukemia & Lymphoma Society}
+  - {org: Formerly LLS, name: Blood Cancer United}
   - {org: LRF, name: Leukemia Research Foundation}
 
 pi_bio:
