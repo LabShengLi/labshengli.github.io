@@ -7,12 +7,12 @@ place: Los Angeles, CA
 hero: AI and multi-omics to decode how *aging reshapes* our blood.
 mission: Using AI to turn biological data into *a deeper understanding of* leukemia and aging.
 funders:
-  - {org: NIH, name: National Institute of General Medical Sciences}
-  - {org: NIH, name: National Cancer Institute}
-  - {org: NIH, name: National Institute on Aging}
-  - {org: NIH, name: National Human Genome Research Institute}
-  - {org: Formerly LLS, name: Blood Cancer United}
-  - {org: LRF, name: Leukemia Research Foundation}
+  - {org: NIH, name: National Institute of General Medical Sciences, url: "https://www.nigms.nih.gov/"}
+  - {org: NIH, name: National Cancer Institute, url: "https://www.cancer.gov/"}
+  - {org: NIH, name: National Institute on Aging, url: "https://www.nia.nih.gov/"}
+  - {org: NIH, name: National Human Genome Research Institute, url: "https://www.genome.gov/"}
+  - {org: Formerly LLS, name: Blood Cancer United, url: "https://bloodcancerunited.org/"}
+  - {org: LRF, name: Leukemia Research Foundation, url: "https://leukemiarf.org/"}
 
 pi_bio:
   - >-
