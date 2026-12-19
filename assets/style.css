@@ -109,6 +109,8 @@ details[open] summary::before{content:"− "}
 .funders li{background:var(--card);color:var(--cardink);border-top:3px solid var(--red);border-radius:6px;padding:20px 18px;display:flex;flex-direction:column;gap:6px;min-height:120px}
 .funders i{font:500 10px var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--red);font-style:normal}
 .funders b{font:400 19px/1.2 var(--serif)}
+.funders a{display:flex;flex-direction:column;gap:6px;flex:1;margin:-20px -18px;padding:20px 18px;color:inherit;text-decoration:none}
+.funders a:hover b,.funders a:focus-visible b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 .funders span{margin-top:auto;font:12px/1.5 var(--mono);color:#7a5a52}
 
 footer{border-top:1px solid var(--line);padding:36px 0 48px}
