@@ -104,7 +104,8 @@ details[open] summary::before{content:"− "}
 .btn{display:inline-block;padding:14px 26px;border:1px solid var(--gold);border-radius:999px;font:500 14px var(--mono);text-decoration:none}
 .btn:hover,.btn:focus-visible{background:var(--gold);color:#3d0306}
 
-.funders{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.funders{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:600px){.funders{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .funders li{background:var(--card);color:var(--cardink);border-top:3px solid var(--red);border-radius:6px;padding:20px 18px;display:flex;flex-direction:column;gap:6px;min-height:120px}
 .funders i{font:500 10px var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--red);font-style:normal}
 .funders b{font:400 19px/1.2 var(--serif)}
