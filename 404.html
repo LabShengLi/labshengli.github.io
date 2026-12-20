@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sheng Li Lab</title>
+<meta name="robots" content="noindex">
+<script>
+(function () {
+  // Old Wix page addresses -> sections of the new one-page site
+  var map = {
+    "publications": "publications",
+    "people": "people",
+    "software": "software",
+    "lab-news": "news",
+    "news": "news",
+    "lab-photos": "gallery",
+    "gallery": "gallery",
+    "openings": "join",
+    "join": "join",
+    "contact": "contact",
+    "research": "research",
+    "media": "media"
+  };
+  var first = location.pathname.replace(/^\/+|\/+$/g, "").toLowerCase().split("/")[0];
+  location.replace("/" + (map[first] ? "#" + map[first] : ""));
+})();
+</script>
+</head>
+<body>
+<p>This page has moved. Go to <a href="/">Sheng Li Lab</a>.</p>
+</body>
+</html>
